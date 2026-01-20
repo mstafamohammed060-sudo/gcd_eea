@@ -297,7 +297,16 @@ export default function Home() {
             </p>
           </div>
         )}
+          <div className="max-w-7xl mx-auto px-3 sm:px-4">
+            <div className="border-t border-gray-800 pt-4 sm:pt-6 text-center text-gray-500 text-xs sm:text-sm">
+              <p>© {new Date().getFullYear()} All rights reserved.</p>
+              <p className="mt-1">~ Alex .D Mekhail ~</p>
+            </div>
+          </div>
+        
       </div>
+      
     </div>
+    
   );
 }
